@@ -130,6 +130,8 @@ def verify_mapping(tree):
     missing = []
     for persona, entry in load_mapping()["mappings"].items():
         for item in entry["items"]:
+            if item.startswith("native:"):
+                continue  # our own skills are not in the ECC tree
             if item_path(item) not in tree:
                 missing.append((persona, item))
     return missing

@@ -48,6 +48,8 @@ the year-based scheme described in the [README](README.md#versioning).
   plus a CI secret.
 
 ### Fixed
+- `ian_sync.py --check` crashed with `KeyError: 'native'` on mapping items we
+  wrote ourselves. Native items are now skipped when checking the ECC tree.
 - `check_duplicates.py` crashed on the Ban-Sales reference templates, which
   made the CI job fail on every push since 2026-10-30. It now skips
   `references/` and `assets/`, like the validator.
