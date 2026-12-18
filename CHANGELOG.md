@@ -15,6 +15,24 @@ the year-based scheme described in the [README](README.md#versioning).
   and issue/PR templates.
 
 ### Changed
+- Working standards re-synced from the live Hermes deployment (2026-12-18):
+  `sync/standards/` updated for Zan (adds the `/skill council` rule for
+  ambiguous decisions), Ian-Opt and Ran-Web, with four new files for
+  Ian-QA-EndToEnd, Ian-QA-Security, Ian-UX-Accessibility and Ran-Web-SEO.
+- Eight personas had their working standards as unmarked text (Zan,
+  Ian-DevOps, Ian-Opt, Ran-Web and the four L3s above). They now sit inside
+  the `ian-sync:standards` markers, so `ian_sync.py --apply-personas`
+  updates them in place instead of appending a duplicate block.
+- `ecc-mapping` and `ecc-fit` applied to the five L2/L3 personas that were
+  still missing them.
+- Held back on purpose: the newer standards for Ban, Ian, Pan, Ian-API,
+  Ian-Plan, Ian-QA, Ian-UI, Ran-Brand and Wan name thirteen `/skill`
+  references that are not imported or native yet (`investor-outreach`,
+  `backend-patterns`, `change-impact`, `docs-governance`, `module-regression`,
+  `test-collaboration`, `frontend-patterns`, `coding-standards`,
+  `product-capability`, `brand-discovery`, `content-engine`, `crosspost`,
+  `frontend-slides`). They stay on the previous text until those skills are
+  imported and mapped, so `ian_sync.py --audit` stays green.
 - Qan's metadata and docs now match its prompt: quotes & captions, not pricing.
 - Ian and Ian-Plan route engineering work to the Ian-* specialists.
 - Language policy: prompts in English, triggers may be bilingual, and
@@ -27,6 +45,8 @@ the year-based scheme described in the [README](README.md#versioning).
   plus a CI secret.
 
 ### Fixed
+- `ian_sync.py --audit` failed on the seven Ban-Sales personas, which were
+  neither mapped nor listed; they are now in `not_assessed`.
 - The sync no longer writes a second top-level `agent:` key into
   `config.yaml`, which made YAML drop either the hierarchy or the
   personalities. Legacy blocks are migrated automatically.

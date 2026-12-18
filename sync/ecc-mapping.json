@@ -578,7 +578,14 @@
     "ai-regression-testing": "Next.js, Vitest and Supabase specific, with a .claude/commands sample; the idea that every fixed bug needs a regression test is in the Ian-QA standards"
   },
   "not_assessed": [
-    "jan"
+    "jan",
+    "ban-sales",
+    "ban-sales-close",
+    "ban-sales-market",
+    "ban-sales-pitch",
+    "ban-sales-prospect",
+    "ban-sales-qualify",
+    "ban-sales-research"
   ],
   "native_skills": {
     "grounded-citations": {
