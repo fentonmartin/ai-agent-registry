@@ -5,6 +5,10 @@ the year-based scheme described in the [README](README.md#versioning).
 
 ## [Unreleased]
 
+## [v2026.0.3] - 2026-12-18
+
+Includes everything since v2026.0.1 that was not listed under v2026.0.2.
+
 ### Added
 - GitHub Pages site (`index.md`, Cayman theme with dark overrides).
 - n8n section in the import guide.
@@ -72,5 +76,7 @@ Initial public release: 32 personas (L0: 2, L1: 11, L2: 19), the
 `sync_personas.py` sync script for Hermes, validators, and import guides
 for AutoGen, CrewAI and LangGraph.
 
-[Unreleased]: https://github.com/fentonmartin/ai-agent-registry/compare/v2026.0.1...HEAD
+[Unreleased]: https://github.com/fentonmartin/ai-agent-registry/compare/v2026.0.3...HEAD
+[v2026.0.3]: https://github.com/fentonmartin/ai-agent-registry/compare/v2026.0.2...v2026.0.3
+[v2026.0.2]: https://github.com/fentonmartin/ai-agent-registry/releases/tag/v2026.0.2
 [v2026.0.1]: https://github.com/fentonmartin/ai-agent-registry/releases/tag/v2026.0.1

@@ -293,8 +293,9 @@ full guide on adding personas, improving prompts, and extending the framework.
 We use **year-based versioning**: `v{year}.{major}.{minor}`
 
 |- **v2026.0.1** — Initial public release
-|- **v2026.0.2** — L3 layer, Ian-Opt, full ECC mapping (current)
-- Patch releases increment the minor: `v2026.0.2`, `v2026.0.3`, ...
+|- **v2026.0.2** — L3 layer, Ian-Opt, full ECC mapping
+|- **v2026.0.3** — Working standards re-synced, 7 more ECC skills, CI fix (current)
+- Patch releases increment the minor: `v2026.0.3`, `v2026.0.4`, ...
 
 Major version (the middle number) resets to 0 each year. A new year starts
 at `.0.1`.
