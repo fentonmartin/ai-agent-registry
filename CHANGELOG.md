@@ -15,24 +15,27 @@ the year-based scheme described in the [README](README.md#versioning).
   and issue/PR templates.
 
 ### Changed
-- Working standards re-synced from the live Hermes deployment (2026-12-18):
-  `sync/standards/` updated for Zan (adds the `/skill council` rule for
-  ambiguous decisions), Ian-Opt and Ran-Web, with four new files for
-  Ian-QA-EndToEnd, Ian-QA-Security, Ian-UX-Accessibility and Ran-Web-SEO.
-- Eight personas had their working standards as unmarked text (Zan,
-  Ian-DevOps, Ian-Opt, Ran-Web and the four L3s above). They now sit inside
-  the `ian-sync:standards` markers, so `ian_sync.py --apply-personas`
+- Working standards re-synced from the live Hermes deployment (2026-12-18).
+  `sync/standards/` now holds the current text for all 26 personas that
+  carry a standards block (12 updated, 4 new: `ian-qa-endtoend`,
+  `ian-qa-security`, `ian-ux-accessibility`, `ran-web-seo`). Highlights:
+  Zan gets the `/skill council` rule, Ian a coding baseline, and Ban,
+  Ian-API, Ian-UI, Ran-Brand and Wan name the skills they now import.
+- Seven more ECC skills imported from v2.2.3 and mapped: `investor-outreach`,
+  `backend-patterns`, `frontend-patterns`, `coding-standards`,
+  `brand-discovery`, `content-engine`, `crosspost` (35 imports in total,
+  with `x-api` now counted). All are Markdown only.
+- Not imported on purpose: `product-capability` (reference only) and
+  `frontend-slides` (ships shell and Python scripts). Pan, Wan, Ian-Plan and
+  Ian-QA standards do not name them or four skills that exist only on ECC
+  `main` and not in a release (`change-impact`, `docs-governance`,
+  `module-regression`, `test-collaboration`), so `ian_sync.py --audit` stays
+  green. Revisit when a release ships them.
+- 17 personas had their working standards as unmarked text. They now sit
+  inside the `ian-sync:standards` markers, so `ian_sync.py --apply-personas`
   updates them in place instead of appending a duplicate block.
 - `ecc-mapping` and `ecc-fit` applied to the five L2/L3 personas that were
   still missing them.
-- Held back on purpose: the newer standards for Ban, Ian, Pan, Ian-API,
-  Ian-Plan, Ian-QA, Ian-UI, Ran-Brand and Wan name thirteen `/skill`
-  references that are not imported or native yet (`investor-outreach`,
-  `backend-patterns`, `change-impact`, `docs-governance`, `module-regression`,
-  `test-collaboration`, `frontend-patterns`, `coding-standards`,
-  `product-capability`, `brand-discovery`, `content-engine`, `crosspost`,
-  `frontend-slides`). They stay on the previous text until those skills are
-  imported and mapped, so `ian_sync.py --audit` stays green.
 - Qan's metadata and docs now match its prompt: quotes & captions, not pricing.
 - Ian and Ian-Plan route engineering work to the Ian-* specialists.
 - Language policy: prompts in English, triggers may be bilingual, and

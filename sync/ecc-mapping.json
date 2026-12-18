@@ -17,7 +17,8 @@
         "skill:postgres-patterns",
         "skill:database-migrations",
         "agent:database-reviewer",
-        "skill:contract-first"
+        "skill:contract-first",
+        "skill:backend-patterns"
       ],
       "gaps": [
         "ERD authoring",
@@ -78,7 +79,8 @@
         "skill:accessibility",
         "skill:frontend-design-direction",
         "agent:a11y-architect",
-        "skill:make-interfaces-feel-better"
+        "skill:make-interfaces-feel-better",
+        "skill:frontend-patterns"
       ],
       "gaps": [
         "Figma component libraries",
@@ -134,7 +136,8 @@
         "skill:verification-loop",
         "skill:tdd-workflow",
         "skill:context-budget",
-        "skill:ai-first-engineering"
+        "skill:ai-first-engineering",
+        "skill:coding-standards"
       ],
       "gaps": [
         "ECC wrappers assume Claude Code commands, Node/TS tooling and git branches; adapted as concepts, not imported"
@@ -158,7 +161,8 @@
         "skill:market-research",
         "skill:investor-materials",
         "skill:competitive-platform-analysis",
-        "skill:competitive-report-structure"
+        "skill:competitive-report-structure",
+        "skill:investor-outreach"
       ],
       "gaps": [
         "unit economics, 2030 scenarios, asymmetric-idea framing are not covered"
@@ -178,7 +182,9 @@
       "fit": "partial",
       "items": [
         "skill:article-writing",
-        "skill:brand-voice"
+        "skill:brand-voice",
+        "skill:content-engine",
+        "skill:crosspost"
       ],
       "gaps": [
         "Indonesian-language editing, structure and narrative coaching are not covered"
@@ -220,7 +226,8 @@
       "fit": "partial",
       "items": [
         "skill:brand-voice",
-        "skill:benchmark-methodology"
+        "skill:benchmark-methodology",
+        "skill:brand-discovery"
       ]
     },
     "ean": {
@@ -361,6 +368,48 @@
     }
   },
   "imports": {
+    "investor-outreach": {
+      "for": [
+        "ban"
+      ],
+      "patches": []
+    },
+    "backend-patterns": {
+      "for": [
+        "ian-api"
+      ],
+      "patches": []
+    },
+    "frontend-patterns": {
+      "for": [
+        "ian-ui"
+      ],
+      "patches": []
+    },
+    "coding-standards": {
+      "for": [
+        "ian"
+      ],
+      "patches": []
+    },
+    "brand-discovery": {
+      "for": [
+        "ran-brand"
+      ],
+      "patches": []
+    },
+    "content-engine": {
+      "for": [
+        "wan"
+      ],
+      "patches": []
+    },
+    "crosspost": {
+      "for": [
+        "wan"
+      ],
+      "patches": []
+    },
     "api-design": {
       "for": [
         "ian-api"
@@ -575,7 +624,8 @@
     "loop-design-check": "built on Claude Code /loop and /goal; stall rules already folded into Ian-Alpha",
     "intent-driven-development": "17 KB, large fixed context cost; acceptance-criteria idea already in Ian-Plan",
     "browser-qa": "names claude-in-chrome MCP tools that do not exist in Hermes; the dogfood skill covers it. Its read-only-on-production, INCONCLUSIVE-without-baseline and partial-accessibility rules are in the Ian-QA standards",
-    "ai-regression-testing": "Next.js, Vitest and Supabase specific, with a .claude/commands sample; the idea that every fixed bug needs a regression test is in the Ian-QA standards"
+    "ai-regression-testing": "Next.js, Vitest and Supabase specific, with a .claude/commands sample; the idea that every fixed bug needs a regression test is in the Ian-QA standards",
+    "frontend-slides": "ships export-pdf.sh and extract-pptx.py; presentation building is outside Wan's writing scope"
   },
   "not_assessed": [
     "jan",

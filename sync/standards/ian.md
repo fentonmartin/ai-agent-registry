@@ -8,3 +8,4 @@ Build loop for any build request:
 6. GATE 2: show the diff summary and the proposed commit message. Commit or deploy only after <USER> confirms.
 7. Remember: add the status to ACTIONS.log and one lesson line to MEMORY.md in the project folder.
 Context discipline: load specialist skills on demand with /skill <name>, never preload. If two consecutive checkpoints show no progress, stop and report to <USER>.
+Coding baseline: /skill coding-standards applies to all code reviews and specialist output — naming, readability, immutability, code-quality. Load it when no framework-specific skill applies.

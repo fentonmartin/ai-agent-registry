@@ -50,7 +50,7 @@ Every item was checked against ECC release v2.2.3: the file exists and its descr
 | `e2e-testing` | Ian-QA, Ian-QA-EndToEnd (L3) |
 | `flutter-dart-code-review` | Ian-Flutter |
 | `frontend-patterns` | Ian-UI |
-| `frontend-slides` | Wan |
+| `frontend-slides` | Wan (not imported, see below) |
 | `investor-materials` | Ban |
 | `investor-outreach` | Ban |
 | `make-interfaces-feel-better` | Ian-UI |
@@ -59,7 +59,7 @@ Every item was checked against ECC release v2.2.3: the file exists and its descr
 | `operator-approval-loop` | Zan |
 | `parallel-execution-optimizer` | Ian-Opt |
 | `postgres-patterns` | Ian-API |
-| `product-capability` | Pan |
+| `product-capability` | Pan (not imported, see below) |
 | `product-lens` | Pan |
 | `production-audit` | Ian-DevOps |
 | `security-review` | Ian-QA-Security (L3) |
@@ -113,7 +113,7 @@ Mapped to personas but not preloaded. Loaded on demand by skill name when the to
 - Context discipline (from `context-budget`): skills load on demand, never preloaded.
 - Zan outbound approval (from `operator-approval-loop`): draft, show exact text, send only after approval of that exact text, keep a record.
 
-## Imported skills (27)
+## Imported skills (35)
 
 Verbatim from v2.2.3, MIT. Patches only where a path or command does not exist in Hermes.
 
@@ -139,6 +139,14 @@ Verbatim from v2.2.3, MIT. Patches only where a path or command does not exist i
 - `production-audit`: ian-devops, ian-secred
 - `parallel-execution-optimizer`: ian-alpha
 - `competitive-report-structure`: ban, ran-business
+- `investor-outreach`: ban
+- `backend-patterns`: ian-api
+- `frontend-patterns`: ian-ui
+- `coding-standards`: ian
+- `brand-discovery`: ran-brand
+- `content-engine`: wan
+- `crosspost`: wan
+- `x-api`: ran-web
 - `make-interfaces-feel-better`: ian-ui
 - `seo`: ran-web
 - `e2e-testing`: ian-qa
@@ -147,6 +155,7 @@ Verbatim from v2.2.3, MIT. Patches only where a path or command does not exist i
 
 ## Not imported, with reason
 
+- `frontend-slides`: ships `export-pdf.sh` and `extract-pptx.py`; building slide decks is outside Wan's writing scope and we do not import third-party scripts for it
 - `security-scan`: scans .claude/ config with AgentShield, Claude-specific
 - `docker-patterns`: built around ECC's own docker/plugin-setup compose files
 - `design-system`: examples use ECC slash commands that do not exist in Hermes; reference only
