@@ -7,11 +7,14 @@ seen = {}
 dups = False
 
 for f in sorted(persona_dir.rglob("*.md")):
+    # Reference templates are not personas; the validator skips them too.
+    if "references" in f.parts or "assets" in f.parts:
+        continue
     content = f.read_text(encoding="utf-8")
     parts = content.split("---\n", 2)
     if len(parts) >= 3:
         fm = yaml.safe_load(parts[1])
-        name = fm.get("name")
+        name = fm.get("name") if isinstance(fm, dict) else None
         if name:
             if name in seen:
                 print(f"DUPLICATE key: {name} in {f} and {seen[name]}")

@@ -45,6 +45,9 @@ the year-based scheme described in the [README](README.md#versioning).
   plus a CI secret.
 
 ### Fixed
+- `check_duplicates.py` crashed on the Ban-Sales reference templates, which
+  made the CI job fail on every push since 2026-10-30. It now skips
+  `references/` and `assets/`, like the validator.
 - `ian_sync.py --audit` failed on the seven Ban-Sales personas, which were
   neither mapped nor listed; they are now in `not_assessed`.
 - The sync no longer writes a second top-level `agent:` key into
